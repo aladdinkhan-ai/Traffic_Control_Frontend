@@ -10,6 +10,11 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
+        neon: "bg-gradient-to-br from-primary to-indigo text-primary-foreground shadow-neon hover:brightness-110",
+        neonOutline: "border border-primary/40 bg-transparent text-primary hover:bg-primary/10 hover:border-primary/70",
+        dangerOutline: "border border-destructive/40 bg-transparent text-destructive hover:bg-destructive/10",
+        success: "bg-gradient-to-br from-success to-primary text-primary-foreground shadow-success hover:brightness-110",
+        warning: "bg-gradient-to-br from-warning to-destructive text-primary-foreground shadow-warning hover:brightness-110",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:
           "border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground",
