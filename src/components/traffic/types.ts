@@ -1,6 +1,6 @@
 export type RoadState = { id: number; name: string; color: string; vehicleCount: number; vehiclesCleared: number; isGreen: boolean; waitTime: number };
 export type GanttEntry = { roadIndex: number; roadName: string; color: string; duration: number; startTime: number };
-export type Session = { id: number; timestamp: string; duration: number; algorithm: "RR" | "FCFS"; totalCleared: number; avgWaitTime: number; efficiency: number; perRoad: { id: number; name: string; cleared: number; avgWait: number; greenTimePercent: number }[]; ganttData: GanttEntry[] };
+export type Session = { id: number | string; timestamp: string; duration: number; algorithm: "RR" | "FCFS"; totalCleared: number; avgWaitTime: number; efficiency: number; perRoad: { id: number; name: string; cleared: number; avgWait: number; greenTimePercent: number }[]; ganttData: GanttEntry[] };
 
 export const ROAD_COLORS = ["var(--north)", "var(--east)", "var(--south)", "var(--west)"];
 export const INITIAL_ROADS: RoadState[] = [
